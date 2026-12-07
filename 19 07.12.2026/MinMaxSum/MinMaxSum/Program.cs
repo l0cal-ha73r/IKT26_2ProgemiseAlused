@@ -8,14 +8,14 @@
 
             int[] numbers = new int[10] { 1, 10, 15, 7, 22, 3, 35, 78, 34, 99 };
 
-            //sorteerib numbrid alates suuremast väiksemani
+            //sorteerib numbrid alates väiksemast suuremani
             Array.Sort(numbers);
             foreach (int i in numbers)
             {
                 Console.WriteLine(i);
             }
             Console.WriteLine("------------------------------");
-            //vastupidine järjestus
+            //suuremast väiksemani
             Array.Reverse(numbers);
             foreach (var number in numbers)
             {
